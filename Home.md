@@ -23,7 +23,7 @@ Home Assistant | Wiren Board | Node-RED | Zigbee2MQTT
 
 # 03-WirenBoard
 
-* ## [О компании](https://github.com/dneveroff-personal/smart-house-docs/wiki/03-WirenBoard/About)
+* ## [О компании](https://github.com/dneveroff-personal/smart-house-docs/wiki/Wiren-Board#wiren-board)
 
 # 04-HomeAssistant
 
