@@ -10,7 +10,10 @@
 # 01-База
 
 * ## [Основные понятия](https://github.com/dneveroff-personal/smart-house-docs/wiki/Base)
+Что такое умный дом | Архитектуры | Автономный дом
 * ## [Протоколы и технологии](https://github.com/dneveroff-personal/smart-house-docs/wiki/Tech)
+MQTT | Modbus | Zigbee | Z-Wave | CAN | RS-485 | KNX
+
 * ## [Платформы и ПО](https://github.com/dneveroff-personal/smart-house-docs/wiki/Soft)
 
 # 12-Dictionary
