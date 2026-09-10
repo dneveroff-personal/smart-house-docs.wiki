@@ -15,6 +15,7 @@
 MQTT | Modbus | Zigbee | Z-Wave | CAN | RS-485 | KNX
 
 * ## [Платформы и ПО](https://github.com/dneveroff-personal/smart-house-docs/wiki/Soft)
+Home Assistant | Wiren Board | Node-RED | Zigbee2MQTT
 
 # 12-Dictionary
 
