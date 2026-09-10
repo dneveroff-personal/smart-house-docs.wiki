@@ -27,4 +27,4 @@ Home Assistant | Wiren Board | Node-RED | Zigbee2MQTT
 
 # 04-HomeAssistant
 
-* ## [О компании](https://github.com/dneveroff-personal/smart-house-docs/wiki/04-HomeAssistant/About)
+* ## [О компании](https://github.com/dneveroff-personal/smart-house-docs/wiki/HomeAssistant)
