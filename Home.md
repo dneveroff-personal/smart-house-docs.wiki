@@ -4,16 +4,16 @@
 # 00-Notes
 Заметки | Без категории | Неразобранное пока по категориям
 
-* ### [Бэклог вопросов](https://github.com/dneveroff-personal/smart-house-docs/wiki/Backlog)
-* ### [Бэклог на развитие](https://github.com/dneveroff-personal/smart-house-docs/wiki/Future-backlog)
+* ## [Бэклог вопросов](https://github.com/dneveroff-personal/smart-house-docs/wiki/Backlog)
+* ## [Бэклог на развитие](https://github.com/dneveroff-personal/smart-house-docs/wiki/Future-backlog)
 
 # 01-Devices
 
-* ### [Devices](https://github.com/dneveroff-personal/smart-house-docs/wiki/Devices)
+* ## [Devices](https://github.com/dneveroff-personal/smart-house-docs/wiki/Devices)
 
 # 02-Dictionary
 
-* ### [Словарь терминов](https://github.com/dneveroff-personal/smart-house-docs/wiki/Dictionary)
+* ## [Словарь терминов](https://github.com/dneveroff-personal/smart-house-docs/wiki/Dictionary)
 
 # 03-WirenBoard
 
