@@ -4,8 +4,8 @@
 # 00-notes
 Заметки | Без категории | Неразобранное пока по категориям
 
-* ### [[[Backlog](https://github.com/dneveroff-personal/smart-house-docs/wiki/Backlog)]] - бэклог не решенных вопросов
-* ### [[[Future-backlog](https://github.com/dneveroff-personal/smart-house-docs/wiki/Future-backlog)]] - бэклог задач на пост продакшен развитие 
+* ### [Backlog](https://github.com/dneveroff-personal/smart-house-docs/wiki/Backlog) - бэклог не решенных вопросов
+* ### [Future-backlog](https://github.com/dneveroff-personal/smart-house-docs/wiki/Future-backlog) - бэклог задач на пост продакшен развитие 
 
 # 01-Devices
 Конечные устройства
