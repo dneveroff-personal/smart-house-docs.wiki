@@ -17,14 +17,26 @@ MQTT | Modbus | Zigbee | Z-Wave | CAN | RS-485 | KNX
 * ## [Платформы и ПО](https://github.com/dneveroff-personal/smart-house-docs/wiki/Soft)
 Home Assistant | Wiren Board | Node-RED | Zigbee2MQTT
 
+# 02-Оборудование
+
+* ## [Контроллеры](https://github.com/dneveroff-personal/smart-house-docs/wiki/Controllers)
+* ## [Датчики](https://github.com/dneveroff-personal/smart-house-docs/wiki/Sensors)
+* ## [Другие устройства](https://github.com/dneveroff-personal/smart-house-docs/wiki/Devices)
+
+# 03-Экосистемы и бренды
+
+* ## [Экосистемы и бренды](https://github.com/dneveroff-personal/smart-house-docs/wiki/Brands)
+Яндекс | Сбер | Xiaomi/Aqara | Larnitech | KNX
+
+# 04-WirenBoard
+
+* ## [О компании](https://github.com/dneveroff-personal/smart-house-docs/wiki/Wiren-Board)
+
+# 05-HomeAssistant
+
+* ## [О компании](https://github.com/dneveroff-personal/smart-house-docs/wiki/HomeAssistant)
+
 # 12-Dictionary
 
 * ## [Словарь терминов](https://github.com/dneveroff-personal/smart-house-docs/wiki/Dictionary)
 
-# 03-WirenBoard
-
-* ## [О компании](https://github.com/dneveroff-personal/smart-house-docs/wiki/Wiren-Board#wiren-board)
-
-# 04-HomeAssistant
-
-* ## [О компании](https://github.com/dneveroff-personal/smart-house-docs/wiki/HomeAssistant)
