@@ -9,7 +9,7 @@
 
 # 01-База
 
-* ## [Основные понятия](https://github.com/dneveroff-personal/smart-house-docs/wiki/Base/Arch)
+* ## [Основные понятия](https://github.com/dneveroff-personal/smart-house-docs/wiki/Base)
 * ## [Протоколы и технологии](https://github.com/dneveroff-personal/smart-house-docs/wiki/Tech)
 * ## [Платформы и ПО](https://github.com/dneveroff-personal/smart-house-docs/wiki/Soft)
 
