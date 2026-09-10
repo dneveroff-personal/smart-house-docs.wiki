@@ -1,4 +1,5 @@
 ## Home Assistant
+[Подробнее о Home Assistant](https://github.com/dneveroff-personal/smart-house-docs/wiki/HomeAssistant)
 **Что это**: открытая платформа для автоматизации умного дома (Apache 2.0).  
 **Установка**: Raspberry Pi, Wiren Board, мини-ПК, Docker, виртуальная машина.  
 **Интеграции**: 2000+ нативных, ещё больше через HACS.  
