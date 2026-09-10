@@ -28,15 +28,22 @@ Home Assistant | Wiren Board | Node-RED | Zigbee2MQTT
 * ## [Экосистемы и бренды](https://github.com/dneveroff-personal/smart-house-docs/wiki/Brands)
 Яндекс | Сбер | Xiaomi/Aqara | Larnitech | KNX
 
-# 04-WirenBoard
+# 04-Автономные дома
+
+* ## [Энергосистема](https://github.com/dneveroff-personal/smart-house-docs/wiki/AD-Energo)
+* ## [Водоснабжение](https://github.com/dneveroff-personal/smart-house-docs/wiki/AD-Water)
+* ## [Канализация](https://github.com/dneveroff-personal/smart-house-docs/wiki/AD-Stock)
+* ## [Связь](https://github.com/dneveroff-personal/smart-house-docs/wiki/AD-Connect)
+
+# 50-WirenBoard
 
 * ## [О компании](https://github.com/dneveroff-personal/smart-house-docs/wiki/Wiren-Board)
 
-# 05-HomeAssistant
+# 60-HomeAssistant
 
 * ## [О компании](https://github.com/dneveroff-personal/smart-house-docs/wiki/HomeAssistant)
 
-# 12-Dictionary
+# 99-Dictionary
 
 * ## [Словарь терминов](https://github.com/dneveroff-personal/smart-house-docs/wiki/Dictionary)
 
