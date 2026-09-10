@@ -10,7 +10,7 @@
 # 01-Devices
 Конечные устройства
 
-* ### [[[Devices](https://github.com/dneveroff-personal/smart-house-docs/wiki/Devices)]] - умные устройства
+* ### [Devices](https://github.com/dneveroff-personal/smart-house-docs/wiki/Devices) - умные устройства
 
 # 02-Dictionary
 Словарь терминов
