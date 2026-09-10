@@ -7,11 +7,13 @@
 * ## [Бэклог вопросов](https://github.com/dneveroff-personal/smart-house-docs/wiki/Backlog)
 * ## [Бэклог на развитие](https://github.com/dneveroff-personal/smart-house-docs/wiki/Future-backlog)
 
-# 01-Devices
+# 01-База
 
-* ## [Devices](https://github.com/dneveroff-personal/smart-house-docs/wiki/Devices)
+* ## [Основные понятия](https://github.com/dneveroff-personal/smart-house-docs/wiki/Base/Arch)
+* ## [Протоколы и технологии](https://github.com/dneveroff-personal/smart-house-docs/wiki/Base/Tech)
+* ## [Платформы и ПО](https://github.com/dneveroff-personal/smart-house-docs/wiki/Base/Soft)
 
-# 02-Dictionary
+# 12-Dictionary
 
 * ## [Словарь терминов](https://github.com/dneveroff-personal/smart-house-docs/wiki/Dictionary)
 
