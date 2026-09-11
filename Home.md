@@ -46,6 +46,18 @@ Home Assistant | Wiren Board | Node-RED | Zigbee2MQTT
 * ## [Видеонаблюдение](https://github.com/dneveroff-personal/smart-house-docs/wiki/Secur-Video)
 * ## [Сигнализации](https://github.com/dneveroff-personal/smart-house-docs/wiki/Secur-Ring)
 
+# 07-ГОСТы и Стандарты
+
+* ## [ГОСТ Р 71199-2024](https://github.com/dneveroff-personal/smart-house-docs/wiki/GOST-71199) - Термины и определения
+* ## [ГОСТ Р 71200-2024](https://github.com/dneveroff-personal/smart-house-docs/wiki/GOST-71200) - Общие положения
+* ## [ГОСТ Р 71866-2024](https://github.com/dneveroff-personal/smart-house-docs/wiki/GOST-71866) - Общие технические требования к автоматизированным системам управления зданием
+* ## [ГОСТ Р 71867-2024](https://github.com/dneveroff-personal/smart-house-docs/wiki/GOST-71867) - Стадии создания автоматизированной системы
+управления зданием
+
+
+* ## ISO/IEC 14543-3: KNX
+* ## IEEE 802.15.4: Zigbee
+* ## ITU-T G.9959: Z-Wave
 
 # 50-WirenBoard
 
