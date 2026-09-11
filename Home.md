@@ -21,7 +21,7 @@ Home Assistant | Wiren Board | Node-RED | Zigbee2MQTT
 
 * ## [Контроллеры](https://github.com/dneveroff-personal/smart-house-docs/wiki/Controllers)
 * ## [Датчики](https://github.com/dneveroff-personal/smart-house-docs/wiki/Sensors)
-* ## [Другие устройства](https://github.com/dneveroff-personal/smart-house-docs/wiki/Devices)
+* ## [Конечные устройства](https://github.com/dneveroff-personal/smart-house-docs/wiki/Devices)
 
 # 03-Экосистемы и бренды
 
@@ -34,6 +34,14 @@ Home Assistant | Wiren Board | Node-RED | Zigbee2MQTT
 * ## [Водоснабжение](https://github.com/dneveroff-personal/smart-house-docs/wiki/AD-Water)
 * ## [Канализация](https://github.com/dneveroff-personal/smart-house-docs/wiki/AD-Stock)
 * ## [Связь](https://github.com/dneveroff-personal/smart-house-docs/wiki/AD-Connect)
+
+
+# 05-Безопасность и СКУД (Система Контроля и Управления Доступом)
+
+* ## [СКУД](https://github.com/dneveroff-personal/smart-house-docs/wiki/Secur-SKUD)
+* ## [Видеонаблюдение](https://github.com/dneveroff-personal/smart-house-docs/wiki/Secur-Video)
+* ## [Сигнализации](https://github.com/dneveroff-personal/smart-house-docs/wiki/Secur-Ring)
+
 
 # 50-WirenBoard
 
