@@ -21,14 +21,18 @@ Home Assistant | Wiren Board | Node-RED | Zigbee2MQTT
 
 * ## [Контроллеры](https://github.com/dneveroff-personal/smart-house-docs/wiki/Controllers)
 * ## [Датчики](https://github.com/dneveroff-personal/smart-house-docs/wiki/Sensors)
-* ## [Конечные устройства](https://github.com/dneveroff-personal/smart-house-docs/wiki/Devices)
+* ## [Исполнительные устройства](https://github.com/dneveroff-personal/smart-house-docs/wiki/Devices)
 
-# 03-Экосистемы и бренды
+# 03-Конечные устройства
+
+* ## [Конечные устройства](https://github.com/dneveroff-personal/smart-house-docs/wiki/Int-Devices)
+
+# 04-Экосистемы и бренды
 
 * ## [Экосистемы и бренды](https://github.com/dneveroff-personal/smart-house-docs/wiki/Brands)
 Яндекс | Сбер | Xiaomi/Aqara | Larnitech | KNX
 
-# 04-Автономные дома
+# 05-Автономные дома
 
 * ## [Энергосистема](https://github.com/dneveroff-personal/smart-house-docs/wiki/AD-Energo)
 * ## [Водоснабжение](https://github.com/dneveroff-personal/smart-house-docs/wiki/AD-Water)
@@ -36,7 +40,7 @@ Home Assistant | Wiren Board | Node-RED | Zigbee2MQTT
 * ## [Связь](https://github.com/dneveroff-personal/smart-house-docs/wiki/AD-Connect)
 
 
-# 05-Безопасность и СКУД (Система Контроля и Управления Доступом)
+# 06-Безопасность и СКУД (Система Контроля и Управления Доступом)
 
 * ## [СКУД](https://github.com/dneveroff-personal/smart-house-docs/wiki/Secur-SKUD)
 * ## [Видеонаблюдение](https://github.com/dneveroff-personal/smart-house-docs/wiki/Secur-Video)
