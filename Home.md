@@ -6,6 +6,8 @@
 
 * ## [Бэклог вопросов](https://github.com/dneveroff-personal/smart-house-docs/wiki/Backlog)
 * ## [Бэклог на развитие](https://github.com/dneveroff-personal/smart-house-docs/wiki/Future-backlog)
+* ## [Показать](https://github.com/dneveroff-personal/smart-house-docs/wiki/Notes-To-Show)
+
 
 # 01-База
 
