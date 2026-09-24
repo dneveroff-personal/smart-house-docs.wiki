@@ -1,76 +1,55 @@
 ***smart-house-docs***
 *Вики доки по умным домам*
 
-# 00-Notes
-Заметки | Без категории | Неразобранное пока по категориям
+> # Notes
+Заметки | Не разобранное | не знаешь куда написать - добавь тут
 
-* ## [Бэклог вопросов](https://github.com/dneveroff-personal/smart-house-docs/wiki/Backlog)
-* ## [Бэклог на развитие](https://github.com/dneveroff-personal/smart-house-docs/wiki/Future-backlog)
-* ## [Показать](https://github.com/dneveroff-personal/smart-house-docs/wiki/Notes-To-Show)
+## [Бэклог вопросов](notes-backlog)
+## [Бэклог на перспективу](notes-future-backlog)
+## [Показать](notes-to-show)
 
+***
+> # Словарь терминов и определений
+По алфавиту сгруппированы термины и определения | Записывайте, что находите, и чего нет
 
-# 01-База
+## [СЛОВАРЬ](dict-main)
 
-* ## [Основные понятия](https://github.com/dneveroff-personal/smart-house-docs/wiki/Base)
-Что такое умный дом | Архитектуры | Автономный дом
-* ## [Протоколы и технологии](https://github.com/dneveroff-personal/smart-house-docs/wiki/Tech)
-MQTT | Modbus | Zigbee | Z-Wave | CAN | RS-485 | KNX
+***
 
-* ## [Платформы и ПО](https://github.com/dneveroff-personal/smart-house-docs/wiki/Soft)
-Home Assistant | Wiren Board | Node-RED | Zigbee2MQTT
+> # Оборудование
+Оборудование | Девайсы | Конечные устройства 
 
+## [Категории](devices)
+
+***
+> # Автономный дом
+
+## [Об автономных домах](ah-main)
+
+***
+> # ГОСТы и Стандарты
+
+## [ГОСТ Р 71199-2024](GOST-P-71199.pdf) - Термины и определения
+## [ГОСТ Р 71200-2024](GOST-P-71200.pdf) - Общие положения
+## [ГОСТ Р 71866-2024](GOST-P-71866-2024.pdf) - Общие технические требования к автоматизированным системам управления зданием
+## [ГОСТ Р 71867-2024](GOST-P-71867-2024.pdf) - Стадии создания автоматизированной системы управления зданием
+
+* ## ISO/IEC 14543-3: KNX - добавить ссылку
+* ## IEEE 802.15.4: Zigbee - добавить ссылку
+* ## ITU-T G.9959: Z-Wave - добавить ссылку
+
+***
+> # Wiren Board
+Все о компании | Оборудование
+
+* ## [О компании](wb-about)
+* ## [Обучающие видео](wb-videos)
 * ## [Принципы проектирования умного дома (статья на WirenBoard сайте)](https://wirenboard.com/ru/pages/sh-principles/)
 
-# 02-Оборудование
+***
+> # Home Assistant
 
-* ## [Контроллеры](https://github.com/dneveroff-personal/smart-house-docs/wiki/Controllers)
-* ## [Датчики](https://github.com/dneveroff-personal/smart-house-docs/wiki/Sensors)
-* ## [Исполнительные устройства](https://github.com/dneveroff-personal/smart-house-docs/wiki/Devices)
-
-# 03-Конечные устройства
-
-* ## [Конечные устройства](https://github.com/dneveroff-personal/smart-house-docs/wiki/Int-Devices)
-
-# 04-Экосистемы и бренды
-
-* ## [Экосистемы и бренды](https://github.com/dneveroff-personal/smart-house-docs/wiki/Brands)
-Яндекс | Сбер | Xiaomi/Aqara | Larnitech | KNX
-
-# 05-Автономные дома
-
-* ## [Энергосистема](https://github.com/dneveroff-personal/smart-house-docs/wiki/AD-Energo)
-* ## [Водоснабжение](https://github.com/dneveroff-personal/smart-house-docs/wiki/AD-Water)
-* ## [Канализация](https://github.com/dneveroff-personal/smart-house-docs/wiki/AD-Stock)
-* ## [Связь](https://github.com/dneveroff-personal/smart-house-docs/wiki/AD-Connect)
-
-
-# 06-Безопасность и СКУД (Система Контроля и Управления Доступом)
-
-* ## [СКУД](https://github.com/dneveroff-personal/smart-house-docs/wiki/Secur-SKUD)
-* ## [Видеонаблюдение](https://github.com/dneveroff-personal/smart-house-docs/wiki/Secur-Video)
-* ## [Сигнализации](https://github.com/dneveroff-personal/smart-house-docs/wiki/Secur-Ring)
-
-# 07-ГОСТы и Стандарты
-
-* ## [ГОСТ Р 71199-2024](https://github.com/dneveroff-personal/smart-house-docs/wiki/GOST-71199) - Термины и определения
-* ## [ГОСТ Р 71200-2024](https://github.com/dneveroff-personal/smart-house-docs/wiki/GOST-71200) - Общие положения
-* ## [ГОСТ Р 71866-2024](https://github.com/dneveroff-personal/smart-house-docs/wiki/GOST-71866) - Общие технические требования к автоматизированным системам управления зданием
-* ## [ГОСТ Р 71867-2024](https://github.com/dneveroff-personal/smart-house-docs/wiki/GOST-71867) - Стадии создания автоматизированной системы
-управления зданием
-
-
-* ## ISO/IEC 14543-3: KNX
-* ## IEEE 802.15.4: Zigbee
-* ## ITU-T G.9959: Z-Wave
-
-# 50-WirenBoard
-
-* ## [О компании](Wiren-Board)
-* ## [Обучающие видео](wb-videos)
-
-# 60-HomeAssistant
-
-* ## [О компании](https://github.com/dneveroff-personal/smart-house-docs/wiki/HomeAssistant)
+* ## [О компании](ha-main)
 
 # 99-Dictionary
 
