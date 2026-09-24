@@ -67,6 +67,7 @@ Home Assistant | Wiren Board | Node-RED | Zigbee2MQTT
 
 * ## [О компании](https://github.com/dneveroff-personal/smart-house-docs/wiki/Wiren-Board)
 * ## [Обучающие видео](https://github.com/dneveroff-personal/smart-house-docs/wiki/%D0%9E%D0%B1%D1%83%D1%87%D0%B0%D1%8E%D1%89%D0%B8%D0%B5-%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE)
+* ## [[Wiren-Board|XXX]]
 
 # 60-HomeAssistant
 
