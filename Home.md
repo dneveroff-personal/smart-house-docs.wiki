@@ -28,6 +28,7 @@
 
 * ## [О компании](wb-about)
 * ## [Обучающие видео](wb-videos)
+* ## [Home Assistant на Wiren Board контроллере](wb-under-ha)
 * ## [Принципы проектирования умного дома (статья на WirenBoard сайте)](https://wirenboard.com/ru/pages/sh-principles/)
 
 ***
