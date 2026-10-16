@@ -51,11 +51,13 @@ https://sunpwr.ru/#how
 
 ***
 
-# Существующие компании по интеграции WB+HA и не только:
-## Существующих контор:
-### Москва / Питер
-Емеля.рф
-Smart Space
+# Существующие крупные компании по интеграции WB+HA (наладить партнерство или представительство):
+## Москва / Питер
+* https://емеля.рф Home Assistant и свой скин, используют и WB и другие железяки под запрос клиента
+  https://peertube.wirenboard.com/w/hypcmNHyYbzqhEdeWgCRZD
+
+* Smart Space (https://smartspace.one/about-us/)
+
 iRidi
 SPB Electro (https://spbelectro.pro/umnyj-dom)
 Setpoint (WB+HA) (https://smartfulness.ru/)
@@ -65,3 +67,7 @@ Setpoint (WB+HA) (https://smartfulness.ru/)
 
 ### Пермь
 https://polo-tech.ru/
+
+# Прочие крупные компании по интеграции, кроме WB+HA
+* MOiO (https://moio.pro/partners)  производит свое оборудование и ПО. Только умные дома, но предлагают партнерство.
+* 

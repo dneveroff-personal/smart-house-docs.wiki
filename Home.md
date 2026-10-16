@@ -24,6 +24,7 @@
 ## [Об автономных домах](ah-main)
 ## [Почему вам нужен "Наш Продукт"?](ah-why-us)
 ## [Почему вам нужен "Наш Продукт"? (Короткая версия)](ah-why-us-short)
+## [Почему вам нужен "Наш Продукт"? (Скрипт общения с клиентом)](ah-why-us-ii-script)
 
 ***
 # Wiren Board
@@ -33,6 +34,7 @@
 * ## [Обучающие видео](wb-videos)
 * ## [Home Assistant на Wiren Board контроллере](wb-under-ha)
 * ## [Принципы проектирования умного дома (статья на WirenBoard сайте)](https://wirenboard.com/ru/pages/sh-principles/)
+* ## [Стандарты](wb-standarts)
 
 ***
 # Home Assistant
