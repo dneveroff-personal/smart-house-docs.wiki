@@ -35,6 +35,8 @@
 * ## [Home Assistant на Wiren Board контроллере](wb-under-ha)
 * ## [Принципы проектирования умного дома (статья на WirenBoard сайте)](https://wirenboard.com/ru/pages/sh-principles/)
 * ## [Стандарты](wb-standarts)
+* ## [Принципы проектирования умного дома c WB](wb-build-smart-h)
+* ## [Устройства, протоколы и ПО поддерживаемое WB контроллером](wb-po-protokols-supported)
 
 ***
 # Home Assistant
