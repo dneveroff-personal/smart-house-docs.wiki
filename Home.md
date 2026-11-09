@@ -39,6 +39,9 @@
 * ## [Принципы проектирования умного дома c WB](wb-build-smart-h)
 * ## [Устройства, протоколы и ПО поддерживаемое WB контроллером](wb-po-protokols-supported)
 * ## [Видео обзор всех устройств WB от интегратора (2022 г)](https://www.youtube.com/watch?v=6v5CEbB8Nko)
+* ## [Подбор оборудования Wirenboard и проектирование системы | www.home-matic.ru](https://home-matic.ru/2020/09/wirenboard_podbor_oborudovania/?ysclid=mw39wnkumy606595637)
+* ## [Сравнение систем Умного Дома: Larnitech, HDL, Wirenboard, Beckhoff, Z-Wave, EasyHomePLC | www.home-matic.ru](https://home-matic.ru/2020/07/sravnenie-sistem-umnogo-doma/)
+* ## [Умный Дом Wirenboard — инструкция по первой настройке | www.home-matic.ru](https://home-matic.ru/2020/09/wirenboard-first-manual/)
 
 ***
 # Home Assistant
@@ -47,7 +50,8 @@
 * ## [О компании](ha-main)
 * ## [Интеграция инверторов Deye](ha-deye_integration)
 * ## [Темы для изучения в HA](ha-investigations)
-
+* ## [Умные дома, почему стоит выбрать Home Assistant?](https://t-j.ru/guide/local-smart-home/?cdwuid_attempt=1)
+* 
 ***
 # Словарь терминов и определений
 > По алфавиту сгруппированы термины и определения | Записывайте, что находите, и чего нет
